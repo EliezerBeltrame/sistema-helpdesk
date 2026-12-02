@@ -1,0 +1,29 @@
+{
+  "chamados": [
+    {
+      "id": "1",
+      "solicitante": "Maria Silva",
+      "setor": "Financeiro",
+      "tipo": "Software",
+      "descricao": "Planilha não abre mais",
+      "prioridade": "Alta"
+    },
+    {
+      "solicitante": "dada",
+      "setor": "Financeiro",
+      "tipo": "Hardware",
+      "descricao": "dadadadadadadadadadadadadad",
+      "prioridade": "Média",
+      "id": "8O3YKTBMLMY"
+    },
+    {
+      "solicitante": "dada",
+      "setor": "RH",
+      "tipo": "Software",
+      "descricao": "dadae q  aafafafafafafa",
+      "prioridade": "Alta",
+      "id": "11hyBdnPFAE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
